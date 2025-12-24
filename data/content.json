@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "title": "MXEI Services & Products",
+    "subtitle": "Innovate. Build. Inspire.",
+    "backgroundVideo": "/media/videos/hero.mp4"
+  },
+  "services": [
+    "Tech & Engineering",
+    "Creative & Visual",
+    "Construction",
+    "Real Estate",
+    "Lifestyle"
+  ],
+  "contact": {
+    "email": "contact@mxei.co",
+    "phone": "+255-XXX-XXX-XXX"
+  }
+}
